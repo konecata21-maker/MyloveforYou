@@ -1,0 +1,4 @@
+pygame-ce
+mutagen
+opencv-python
+pillow
